@@ -1,0 +1,26 @@
+# Dependencies
+**/node_modules/
+
+# Environment and credentials
+**/.env
+**/.env.*
+!**/.env.example
+
+# Runtime data and logs
+backend/data/
+logs/
+**/*.log
+**/exports/
+
+# Local backups and generated files
+**/*.bak-*
+**/*.tmp
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# WorkBuddy local project metadata
+.workbuddy-ai/
